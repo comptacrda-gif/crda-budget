@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Redirige toutes les routes vers index.html (nécessaire pour une SPA React)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
